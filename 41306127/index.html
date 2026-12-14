@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>首頁 | Minecraft Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">▦</span>
+        <span>Minecraft Hub</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ 選單</button>
+      <nav id="main-nav" class="main-nav" aria-label="主導覽列">
+        <div class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">🏠 首頁</a>
+        </div>
+        <div class="nav-item has-dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false">
+            <span>⛏️ 麥塊攻略</span>
+            <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="dropdown-menu">
+            <li><a href="guide.html"><span>新手指南與合成圖鑑</span><span class="dropdown-badge">基礎</span></a></li>
+            <li><a href="mc-guides.html#survival"><span>生存開荒與發展路線</span></a></li>
+            <li><a href="mc-guides.html#redstone"><span>紅石與自動化機關</span></a></li>
+            <li><a href="mc-guides.html#bosses"><span>下界與終界 Boss 戰</span></a></li>
+            <li><a href="mc-guides.html#enchanting"><span>附魔、藥水與村民交易</span></a></li>
+          </ul>
+        </div>
+        <div class="nav-item has-dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false">
+            <span>🎮 其他遊戲攻略</span>
+            <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="dropdown-menu">
+            <li><a href="other-games.html"><span>跨遊戲攻略總覽</span><span class="dropdown-badge">4 款</span></a></li>
+            <li><a href="other-games.html?game=terraria"><span>🌳 泰拉瑞亞 Terraria</span></a></li>
+            <li><a href="other-games.html?game=stardew"><span>🌾 星露谷物語 Stardew</span></a></li>
+            <li><a href="other-games.html?game=palworld"><span>🐾 幻獸帕魯 Palworld</span></a></li>
+            <li><a href="other-games.html?game=hollowknight"><span>🗡️ 空洞騎士 Hollow Knight</span></a></li>
+          </ul>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="server.html">🌐 伺服器狀態</a>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="skin.html">🧑 Skin 預覽</a>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="forum.html">💬 玩家討論牆</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="notice-bar">
+      <span class="notice-pill">📢 公告</span>
+      <span class="notice-text">全新導覽下拉選單上線！現已新增「麥塊進階攻略」與「泰拉瑞亞、星露谷、幻獸帕魯、空洞騎士」跨遊戲攻略庫。</span>
+    </div>
+
+    <div class="hero">
+      <div class="cube" aria-hidden="true">▦</div>
+      <small>非官方玩家資訊與攻略基地</small>
+      <h1>探索你的方塊世界與冒險宇宙</h1>
+      <p>從第一把木鎬、紅石機關到終界龍討伐，再延伸到其他熱門沙盒與冒險遊戲攻略，一站搞定。</p>
+      <div class="hero-actions">
+        <a class="button" href="guide.html">新手合成圖鑑 →</a>
+        <a class="button button-amber" href="mc-guides.html">麥塊進階攻略 →</a>
+        <a class="button" href="other-games.html">其他遊戲攻略 →</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <a class="card card-link" href="guide.html">
+        <span class="tag">MINECRAFT 基礎</span>
+        <h2>新手指南與圖鑑</h2>
+        <p>依分類篩選並搜尋常用工具、方塊與工作台合成配方。</p>
+        探索 →
+      </a>
+      <a class="card card-link" href="mc-guides.html">
+        <span class="tag">MINECRAFT 進階</span>
+        <h2>紅石、Boss 與附魔</h2>
+        <p>收錄生存開荒順序、刷鐵機基礎、凋靈/終界龍打法與神級附魔。</p>
+        探索 →
+      </a>
+      <a class="card card-link" href="other-games.html">
+        <span class="tag">跨遊戲攻略</span>
+        <h2>其他遊戲攻略庫</h2>
+        <p>精選泰拉瑞亞、星露谷物語、幻獸帕魯、空洞騎士新手與通關攻略。</p>
+        探索 →
+      </a>
+      <a class="card card-link" href="server.html">
+        <span class="tag">實用工具</span>
+        <h2>伺服器狀態</h2>
+        <p>即時查詢 Java 伺服器在線人數並一鍵複製連線 IP。</p>
+        探索 →
+      </a>
+      <a class="card card-link" href="skin.html">
+        <span class="tag">實用工具</span>
+        <h2>Skin 預覽</h2>
+        <p>輸入玩家 UUID 立即預覽 3D 角色造型。</p>
+        探索 →
+      </a>
+      <a class="card card-link" href="forum.html">
+        <span class="tag">社群互動</span>
+        <h2>玩家討論牆</h2>
+        <p>在目前瀏覽器分享建築作品、種子碼與破關心得。</p>
+        探索 →
+      </a>
+    </div>
+  </main>
+
+  <footer>方塊玩家基地 · 課堂專案 · 非 Mojang 或 Microsoft 官方網站</footer>
+</body>
+</html>
